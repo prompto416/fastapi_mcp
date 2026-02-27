@@ -14,10 +14,22 @@ except Exception:  # pragma: no cover
 
 from .server import FastApiMCP
 from .types import AuthConfig, OAuthMetadata
+from .auth import (
+    ToolAuthorizer,
+    ToolAuthConfig,
+    ToolPermission,
+    require_roles,
+    require_scopes,
+)
 
 
 __all__ = [
     "FastApiMCP",
     "AuthConfig",
     "OAuthMetadata",
+    "ToolAuthorizer",
+    "ToolAuthConfig",
+    "ToolPermission",
+    "require_roles",
+    "require_scopes",
 ]
